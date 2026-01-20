@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Appointment</title>
+
+    <!-- Simple styling -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f7f6;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2b6777;
+        }
+
+        label {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        select, input, button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #2b6777;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1f4f5f;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 18px;
+            color: green;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Book Doctor Appointment</h2>
+    <label>Select Doctor</label><br>
+<select id="doctor">
+  <option value="">-- Select Doctor --</option>
+  <option value="Dr. Ravi (Cardiology)">Dr. Ravi (Cardiology)</option>
+  <option value="Dr. Meena (General)">Dr. Meena (General)</option>
+</select>
+
+<br><br>
+
+<label>Select Date</label><br>
+<input type="date" id="date">
+
+<br><br>
+
+<button onclick="bookAppointment()">Book Appointment</button>
+    <!-- Department -->
+    <label>Department</label>
+    <select id="department">
+        <option value="">Select Department</option>
+        <option>Pediatrics</option>
+        <option>General Medicine</option>
+        <option>Orthopedics</option>
+        <option>Cardiology</option>
+    </select>
+
+    <br><br>
+
+    <!-- Doctor -->
+     <label>Doctor</label>
+<select id="doctor">
+    <option value="">Select Doctor</option>
+    <option value="Dr. A">Dr. A</option>
+    <option value="Dr. B">Dr. B</option>
+    <option value="Dr. C">Dr. C</option>
+</select>
+    <br><br>
+
+    <!-- Date -->
+    <label>Appointment Date</label>
+    <input type="date" id="date">
+
+    <br><br>
+
+    <!-- Button -->
+    <button onclick="bookAppointment()">Book Appointment</button>
+
+    <!-- Message -->
+    <p id="message"></p>
+
+    <!-- JS file -->
+     
+<script src="./js/appointment.js"></script>
+</body>
+</html>

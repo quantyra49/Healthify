@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Doctor Dashboard</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f8f7;
+      text-align: center;
+      padding: 30px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px auto;
+      width: 90%;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    .status {
+      color: green;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Doctor Dashboard</h2>
+
+<div class="card">
+  <p><b>Token 12</b> – Patient: Rahul</p>
+  <button onclick="upload('Rahul')">Upload Prescription</button>
+  <p id="rahulStatus" class="status"></p>
+</div>
+
+<div class="card">
+  <p><b>Token 15</b> – Patient: Amina</p>
+  <button onclick="upload('Amina')">Upload Prescription</button>
+  <p id="aminaStatus" class="status"></p>
+</div>
+
+<script>
+function upload(name) {
+  if (name === "Rahul") {
+    document.getElementById("rahulStatus").innerText =
+      "Prescription uploaded (Verified)";
+  } else {
+    document.getElementById("aminaStatus").innerText =
+      "Prescription uploaded (Verified)";
+  }
+}
+</script>
+
+</body>
+</html>

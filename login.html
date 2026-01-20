@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h2>Login</h2>
+
+    <!-- Mobile Number -->
+    <input type="text" id="mobile" placeholder="Enter Mobile Number">
+    <br><br>
+
+    <!-- Send OTP -->
+    <button onclick="sendOTP()">Send OTP</button>
+    <br><br>
+
+    <!-- OTP -->
+    <input type="text" id="otp" placeholder="Enter OTP">
+    <br><br>
+
+    <!-- Verify OTP -->
+    <button onclick="verifyOTP()">Verify OTP</button>
+
+    <br><br>
+
+    <!-- ROLE SELECTION (ADD THIS HERE 👇) -->
+    <div id="roleSection" style="display:none;">
+        <p>Select your role:</p>
+        <button onclick="goPatient()">Patient</button>
+        <button onclick="goDoctor()">Doctor</button>
+    </div>
+
+    <!-- SCRIPTS (ALWAYS AT BOTTOM) -->
+    <script src="js/login.js"></script>
+
+</body>
+</html>

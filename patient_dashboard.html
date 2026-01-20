@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Patient Dashboard</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f7f6;
+    text-align: center;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.verified {
+    color: green;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1 data-key="title">Patient Dashboard</h1>
+<p>Patient: <span id="patientName"></span></p>
+<div class="card">
+    <h3 data-key="appointment">Appointment Details</h3>
+
+<p>
+  <span data-key="token">Token</span>:
+  <span id="showToken"></span>
+</p>
+
+<p>
+  <span data-key="doctor">Doctor</span>:
+  <span id="showDoctor"></span>
+</p>
+
+<p>
+  <span data-key="date">Date</span>:
+  <span id="showDate"></span>
+</p>
+ <script>
+document.getElementById("showToken").innerText =
+    localStorage.getItem("token") || "-";
+
+document.getElementById("showDoctor").innerText =
+    localStorage.getItem("doctor") || "-";
+
+document.getElementById("showDate").innerText =
+    localStorage.getItem("date") || "-";
+</script>
+</div>
+
+<div class="card">
+    <h3>Medical Records</h3>
+    <p>Prescription - Jan 2026</p>
+    <p class="verified">✔ Verified by Doctor</p>
+    <button onclick="viewPrescription()">View Prescription</button>
+</div>
+
+<div class="card">
+    <h3>Medical DigiLocker</h3>
+
+    <input type="file" id="docUpload">
+    <br><br>
+
+    <button onclick="uploadDoc()">Upload Document</button>
+
+    <p id="docStatus" style="color:green; font-weight:bold;"></p>
+</div>
+
+<script>
+document.getElementById("patientName").innerText =
+    localStorage.getItem("patientName");
+</script>
+
+<script src="js/patient-dashboard.js"></script>
+
+</body>
+</html>
