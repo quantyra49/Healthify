@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Choose Doctor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .doctor-card {
+      background: #ffffff;
+      padding: 15px;
+      margin: 15px auto;
+      max-width: 300px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .doctor-card h3 {
+      margin: 5px 0;
+    }
+
+    .doctor-card p {
+      margin: 5px 0;
+      color: #555;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .back-btn {
+      margin-top: 25px;
+      background-color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Select Doctor</h2>
+
+  <div class="doctor-card">
+    <h3>Dr. A</h3>
+    <p>General Physician</p>
+    <p>Available: 9:00 AM – 1:00 PM</p>
+    <button onclick="selectDoctor('Dr. A')">Choose</button>
+  </div>
+
+  <div class="doctor-card">
+    <h3>Dr. B</h3>
+    <p>Cardiologist</p>
+    <p>Available: 2:00 PM – 6:00 PM</p>
+    <button onclick="selectDoctor('Dr. B')">Choose</button>
+  </div>
+
+  <div class="doctor-card">
+    <h3>Dr. C</h3>
+    <p>Dermatologist</p>
+    <p>Available: 10:00 AM – 4:00 PM</p>
+    <button onclick="selectDoctor('Dr. C')">Choose</button>
+  </div>
+
+  <button class="back-btn" onclick="goBack()">Back to Dashboard</button>
+
+  <script>
+    function selectDoctor(doctorName) {
+      localStorage.setItem("selectedDoctor", doctorName);
+      window.location.href = "appointment.html";
+    }
+
+    function goBack() {
+      window.location.href = "patient_dashboard.html";
+    }
+  </script>
+
+</body>
+</html>
