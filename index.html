@@ -8,9 +8,7 @@
 
 <h2>Select Language / ഭാഷ തിരഞ്ഞെടുക്കുക / ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ</h2>
 
-<button onclick="setLanguage('en')">English</button>
-<button onclick="setLanguage('ml')">മലയാളം</button>
-<button onclick="setLanguage('kn')">ಕನ್ನಡ</button>
+ 
 <div style="text-align:center; margin-top:40px;">
   <a href="login.html">
     <button>English</button>
@@ -40,7 +38,24 @@
 
 
 <!-- IMPORTANT -->
-<script src="js/language.js"></script>
 
+<script src="js/language.js"></script>
+<script>
+  function setLanguage(lang) {
+    // save language
+    localStorage.setItem("language", lang);
+
+    // show appointment & payment buttons
+    document.getElementById("actions").style.display = "block";
+  }
+
+  function bookAppointment() {
+    window.location.href = "appointment.html";
+  }
+
+  function makePayment() {
+    window.location.href = "payment.html";
+  }
+</script>
 </body>
 </html>
